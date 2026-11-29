@@ -12,6 +12,8 @@ Pastas: `marca/`, `sellers/`, `embeds/`, `posts/`, `motions/` e `emoji/`.
 - [logo_comfundo.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/marca/logo_comfundo.png)
 - [logo_lua.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/marca/logo_lua.png)
 - [logo_semfundo.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/marca/logo_semfundo.png)
+- [notion/banner-time-de-marketing.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/marca/notion/banner-time-de-marketing.png) — capa do Time de marketing no Notion (script ao lado)
+- [notion/icone-time-de-marketing.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/marca/notion/icone-time-de-marketing.png) — ícone do Time de marketing no Notion (script ao lado)
 
 ## sellers
 
@@ -38,6 +40,11 @@ Pastas: `marca/`, `sellers/`, `embeds/`, `posts/`, `motions/` e `emoji/`.
 - [ticket-aberto.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/embeds/ticket-aberto.png)
 
 ## posts
+
+- [instagram/eclipsepay-clientes-v2.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/posts/instagram/eclipsepay-clientes-v2.png)
+- [instagram/eclipsepay-integracao-api-v3.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/posts/instagram/eclipsepay-integracao-api-v3.png)
+- [instagram/eclipsepay-produto-digital-gateway.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/posts/instagram/eclipsepay-produto-digital-gateway.png)
+- [instagram/eclipsepay-protecao-meds.png](https://raw.githubusercontent.com/Lotus9024/eclipsepay-midias/main/posts/instagram/eclipsepay-protecao-meds.png)
 
 ## motions
 
